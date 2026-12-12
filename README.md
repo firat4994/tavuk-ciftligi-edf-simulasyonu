@@ -92,3 +92,7 @@ Bu geliştirmelerle gereksiz yemlik değişimlerinin ve tavuk kayıplarının az
 ## Sonuç
 
 Proje; gerçek zamanlı zamanlama, eşzamanlılık, kritik alan yönetimi ve sınırlı kaynak paylaşımı kavramlarının uygulamalı olarak incelenmesini sağlamaktadır.
+
+## Proje Raporu
+
+[Proje raporunu görüntülemek için tıklayınız.](Tavuk_Ciftligi_Proje_Raporu.pdf)
