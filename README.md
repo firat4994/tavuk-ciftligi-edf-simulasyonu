@@ -47,16 +47,41 @@ Sistemde 10 tavuk ve aynı anda en fazla 3 tavuğun yem yiyebildiği bir yemlik 
 
 ## Kurulum ve Çalıştırma
 
-Bilgisayarınızda Java JDK kurulu olmalıdır.
+Programın çalıştırılması için Java JDK kurulu olmalıdır.
 
-Windows ortamında CALISTIR.bat dosyasını çalıştırarak simülasyonu başlatabilirsiniz.
+1. GitHub üzerinden projeyi ZIP olarak indirin.
+2. ZIP dosyasını bir klasöre çıkartın.
+3. `CALISTIR.bat` dosyasını çalıştırın.
+4. Açılan menüden deney numarasını seçin.
 
-Manuel derleme ve çalıştırma komutları:
+### Deney Seçenekleri
 
-    javac -encoding UTF-8 *.java
-    java Main
+| Seçim | Veri seti | Canlı tavuk | Ölen tavuk | Başarı oranı |
+|---|---|---|---|---|
+| 1 | Normal | 10 | 0 | %100 |
+| 2 | Zor | 10 | 0 | %100 |
+| 3 | Çok zor | 9 | 1 | %90 |
 
-Hızlı simülasyon testi için TEST.bat dosyası kullanılabilir.
+Tablodaki sonuçlar, deney seçim menüsü eklenmeden önce gerçekleştirilen 90 saniyelik simülasyonlardan elde edilmiştir.
+
+Her deney aynı EDF + Laxity algoritmasını kullanmaktadır. Yalnızca C, T ve S parametreleri değişmektedir.
+
+### Manuel Çalıştırma
+
+```bash
+javac -encoding UTF-8 *.java
+java Main
+```
+
+Simülasyon 90 saniye sürmektedir. Simülasyon sonunda tavukların doygunluk grafiği oluşturulmaktadır.
+
+### Hızlı Test
+
+```bash
+java Main test
+```
+
+Hızlı test modu mevcuttur ancak güncellenen menülü sürümde henüz başarıyla doğrulanmamıştır.
 
 ## Geliştirme Süreci
 
